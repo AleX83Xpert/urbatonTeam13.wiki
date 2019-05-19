@@ -1,4 +1,9 @@
+**# # Garbage Collection.** 
 Welcome to the urbatonTeam13 wiki!
-https://docs.google.com/spreadsheets/d/1hgMSXSyZGgTJS1b09UeVZOpGARgeriyiJUCvSFf217w/edit#gid=1754806482
 
+Garbage Collection web application on react, flask, c#. We collect data about places, where citizens could utilize their things with some proffit or more ecologicaly. This system have some gamefication fetures, now its just first release of our application.
+
+our api:
+https://docs.google.com/spreadsheets/d/1hgMSXSyZGgTJS1b09UeVZOpGARgeriyiJUCvSFf217w/edit#gid=1754806482
+link to application:
 http://hacathon.liinda.ru:8082
