@@ -9,3 +9,6 @@ https://docs.google.com/spreadsheets/d/1hgMSXSyZGgTJS1b09UeVZOpGARgeriyiJUCvSFf2
 
 link to application:
 http://hacathon.liinda.ru:8082
+
+-----
+https://vc.ru/trade/77935-perekrestok-i-karusel-pokazali-pervye-avtomaty-dlya-priema-plastikovyh-butylok-v-obmen-na-skidki?from=rss
