@@ -11,4 +11,5 @@ link to application:
 http://hacathon.liinda.ru:8082
 
 -----
+«Перекрёсток» и «Карусель» показали первые автоматы для приёма пластиковых бутылок в обмен на скидки:
 https://vc.ru/trade/77935-perekrestok-i-karusel-pokazali-pervye-avtomaty-dlya-priema-plastikovyh-butylok-v-obmen-na-skidki?from=rss
